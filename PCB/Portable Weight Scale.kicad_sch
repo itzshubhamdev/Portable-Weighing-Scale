@@ -1172,7 +1172,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "ScottoKeebs:OLED_128x64"
+		(symbol "ScottoKeebs:OLED_128x32"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1182,7 +1182,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 0 -11.43 0)
+				(at 0 -6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1191,8 +1191,8 @@
 					)
 				)
 			)
-			(property "Value" "OLED_128x64"
-				(at 0 -7.62 0)
+			(property "Value" "OLED_128x32"
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1201,8 +1201,8 @@
 					)
 				)
 			)
-			(property "Footprint" "ScottoKeebs_Components:OLED_128x64"
-				(at 0 -13.97 0)
+			(property "Footprint" "ScottoKeebs_Components:OLED_128x32"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1213,7 +1213,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 1.27 0 90)
+				(at 0 1.27 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1234,10 +1234,10 @@
 					)
 				)
 			)
-			(symbol "OLED_128x64_0_1"
+			(symbol "OLED_128x32_0_1"
 				(rectangle
-					(start 10.16 -10.16)
-					(end -10.16 0)
+					(start 0 5.08)
+					(end 15.24 -5.08)
 					(stroke
 						(width 0)
 						(type default)
@@ -1247,9 +1247,9 @@
 					)
 				)
 			)
-			(symbol "OLED_128x64_1_1"
+			(symbol "OLED_128x32_1_1"
 				(pin power_in line
-					(at -3.81 2.54 270)
+					(at -2.54 -3.81 0)
 					(length 2.54)
 					(name "GND"
 						(effects
@@ -1267,7 +1267,7 @@
 					)
 				)
 				(pin power_in line
-					(at -1.27 2.54 270)
+					(at -2.54 -1.27 0)
 					(length 2.54)
 					(name "VCC"
 						(effects
@@ -1285,7 +1285,7 @@
 					)
 				)
 				(pin input clock
-					(at 1.27 2.54 270)
+					(at -2.54 1.27 0)
 					(length 2.54)
 					(name "SCL"
 						(effects
@@ -1303,7 +1303,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 3.81 2.54 270)
+					(at -2.54 3.81 0)
 					(length 2.54)
 					(name "SDA"
 						(effects
@@ -4065,7 +4065,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical"
 			(at 36.83 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4317,6 +4317,94 @@
 			(project "Portable Weight Scale"
 				(path "/2894f8bc-b849-41e6-a0ee-7c0af7716288"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ScottoKeebs:OLED_128x32")
+		(at 179.07 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2d4acdcd-a6ed-45c6-92d7-03a61c8f0f5d")
+		(property "Reference" "J2"
+			(at 195.58 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "OLED_128x32"
+			(at 195.58 100.3299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "ScottoKeebs_Components:OLED_128x32"
+			(at 179.07 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 179.07 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "8ede1ab9-8032-4824-a0cf-31d2e8937228")
+		)
+		(pin "2"
+			(uuid "264c43bd-34f4-4cc9-ae28-4dca859943b2")
+		)
+		(pin "1"
+			(uuid "bb26afad-87ab-472c-b76b-f7ec401734a0")
+		)
+		(pin "4"
+			(uuid "62c539e3-50b1-4a61-bcbf-a5e8748fc244")
+		)
+		(instances
+			(project "Portable Weight Scale"
+				(path "/2894f8bc-b849-41e6-a0ee-7c0af7716288"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -6697,94 +6785,6 @@
 			(project "Portable Weight Scale"
 				(path "/2894f8bc-b849-41e6-a0ee-7c0af7716288"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "ScottoKeebs:OLED_128x64")
-		(at 179.07 99.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f8bfc57b-dd40-41b5-a2b4-684ce40ed9b9")
-		(property "Reference" "J2"
-			(at 190.5 97.7899 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "OLED_128x64"
-			(at 190.5 100.3299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "ScottoKeebs_Components:OLED_128x64"
-			(at 193.04 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 97.79 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 179.07 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "6a153539-6860-465b-8abc-19f6bb503b1b")
-		)
-		(pin "1"
-			(uuid "a138329d-ac53-4c6a-8453-80766cd31c58")
-		)
-		(pin "2"
-			(uuid "1116b0dd-8e60-42ab-9ce5-d7af422f43e8")
-		)
-		(pin "4"
-			(uuid "c8aa6708-7baf-457d-8383-6479286ca533")
-		)
-		(instances
-			(project "Portable Weight Scale"
-				(path "/2894f8bc-b849-41e6-a0ee-7c0af7716288"
-					(reference "J2")
 					(unit 1)
 				)
 			)
